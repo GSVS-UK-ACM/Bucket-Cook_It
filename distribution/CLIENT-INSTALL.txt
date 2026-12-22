@@ -1,0 +1,14 @@
+BUCKET - COOK IT 0.1.2 | CLIENT INSTALL
+
+1. Close Project Zomboid.
+2. Extract the BucketCookIt folder from this ZIP into %USERPROFILE%\Zomboid\mods.
+   The resulting mod.info should be at Zomboid\mods\BucketCookIt\42\mod.info.
+   Replace the files from any earlier test build when prompted.
+   Use your own Zomboid cache location if the game was started with a custom one.
+3. Launch Project Zomboid. For a local game, enable Bucket - Cook It in Mods.
+   For an existing solo save, also check its own mod list on the Load screen.
+4. Join the server after its owner has installed and enabled this same version.
+   To use the Project Cook window, install the matching Project_Cook and
+   NeatUI_Framework versions from the same sources as the host.
+
+The first test targets Build 42.21. Use TEST-CHECKLIST.txt to report results.

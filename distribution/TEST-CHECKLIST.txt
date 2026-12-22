@@ -1,0 +1,31 @@
+BUCKET - COOK IT 0.1.2 | OWNER TEST CHECKLIST
+
+Record the game build, Project Cook and NeatUI Framework versions, and mode
+(solo or dedicated server). Repeat the core flow on the server with the
+friend's client copy if both players are available.
+
+[ ] Fill a standard metal bucket. Check that a bucket below 90% fill
+    does not offer the vanilla meal recipe, then fill it and look for the
+    soup and stew choices when you have matching ingredients.
+[ ] Add meat, a vegetable and seasoning to a soup through Project Cook
+    Base Cooking. Check that it accepts more than six ordinary additions
+    and that the seasoning uses more than in a cooking pot when available.
+[ ] Prepare stew via the vanilla right-click menu on a second bucket.
+    Check that the ordinary pot still has its usual ingredient limit.
+[ ] Cook a bucket in an oven and the other over a campfire. Try serving
+    before cooking, then confirm that the serving actions work when cooked.
+[ ] Use a mix of 8 regular and 5 fired clay bowls for one batch. Use
+    27 fired clay bowls for the other. Check that both bowl types fill the
+    same requirement, the craft consumes the dish once, and it returns
+    one empty bucket and the selected number of cooked bowls.
+[ ] Try serving with one bowl short or with a bowl containing water.
+    Check that the recipe still needs the full count of empty bowls.
+[ ] Compare served food values to the source dish and confirm that the
+    recipe preserves soup/stew and the ingredient-derived meal name.
+[ ] On the server, reconnect after serving. Check that the portions and
+    single empty bucket are still present and the consumed items stay gone.
+[ ] Check the player's Zomboid/console.txt after joining. Look for one
+    [BucketCookIt] thank-you and the GitHub support link during the session.
+
+Report the first step that behaves differently and any matching error lines
+from the client or server log.

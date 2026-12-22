@@ -1,0 +1,7 @@
+id=BucketCookIt
+name=Bucket - Cook It
+poster=poster.png
+description=Cook soup and stew in a metal bucket and divide the batch into 13 full or 27 smaller bowls.
+modversion=0.1.2
+pzversion=42.21.0
+versionMin=42.21.0

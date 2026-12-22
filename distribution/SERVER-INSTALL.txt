@@ -1,0 +1,19 @@
+BUCKET - COOK IT 0.1.2 | DEDICATED SERVER INSTALL
+
+1. Stop the server and back up its profile and world.
+2. Extract the BucketCookIt folder into the dedicated server account's
+   Zomboid/mods folder. With -cachedir, use the mods folder in that cache.
+   The resulting file should be Zomboid/mods/BucketCookIt/42/mod.info.
+   Replace the files from any earlier test build when prompted.
+3. Check that the server profile's Mods= line includes BucketCookIt.
+   If missing, append it with a semicolon separator. For an empty list,
+   use Mods=BucketCookIt.
+4. Keep WorkshopItems= as it is. This ZIP uses manual installation.
+   The client and server need matching mod files. Each player installs
+   the client ZIP under their own Zomboid/mods folder.
+5. Start the server and connect to the test world. Confirm the game versions
+   on the client and server and follow TEST-CHECKLIST.txt.
+
+If a startup problem appears, stop the test server, remove BucketCookIt
+from Mods=, move its folder out of mods, and restart. Restore the backup if
+you need the pre-test state of the world.
