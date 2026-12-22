@@ -16,4 +16,4 @@ The test build writes a short thank-you with the GitHub support link to the play
 
 ## Support
 
-If you'd like to help GSVS UK ACM make and maintain mods, you can [support us on Patreon](https://www.patreon.com/cw/GSVS_UK_ACM) or [report an issue on GitHub](https://github.com/xboxnuker-rgb/Bucket-Cook_It/issues).
+If you'd like to help GSVS UK ACM make and maintain mods, you can [buy us a coffee on Patreon](https://www.patreon.com/cw/GSVS_UK_ACM/shop) or [report an issue on GitHub](https://github.com/xboxnuker-rgb/Bucket-Cook_It/issues).
