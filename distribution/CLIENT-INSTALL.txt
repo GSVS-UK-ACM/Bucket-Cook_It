@@ -1,4 +1,4 @@
-BUCKET - COOK IT 0.1.2 | CLIENT INSTALL
+BUCKET - COOK IT 0.1.6 | CLIENT INSTALL
 
 1. Close Project Zomboid.
 2. Extract the BucketCookIt folder from this ZIP into %USERPROFILE%\Zomboid\mods.

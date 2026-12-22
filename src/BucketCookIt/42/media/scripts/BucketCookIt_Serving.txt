@@ -2,7 +2,8 @@ module Base
 {
     /* One counted ingredient accepts either vanilla bowl, so a mixed stack
        can satisfy the same recipe. InheritFood divides the meal across all
-       servings and carries over its cooking state, age and food values. */
+       servings and carries over its cooking state, age and food values.
+       PortionWeight.lua sets the weight before handing out the portions. */
     craftRecipe BucketCookItServeFull
     {
         timedAction = MixingBowl,

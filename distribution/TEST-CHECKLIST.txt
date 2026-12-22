@@ -1,4 +1,4 @@
-BUCKET - COOK IT 0.1.2 | OWNER TEST CHECKLIST
+BUCKET - COOK IT 0.1.6 | OWNER TEST CHECKLIST
 
 Record the game build, Project Cook and NeatUI Framework versions, and mode
 (solo or dedicated server). Repeat the core flow on the server with the
@@ -22,10 +22,15 @@ friend's client copy if both players are available.
     Check that the recipe still needs the full count of empty bowls.
 [ ] Compare served food values to the source dish and confirm that the
     recipe preserves soup/stew and the ingredient-derived meal name.
+[ ] Record the cooked bucket's encumbrance before serving a newly prepared
+    batch. A 19-weight bucket should make 13 bowls at about 1.88 each, or
+    27 bowls at about 1.17 each. Each includes the empty bowl's own weight.
+    Check the values on the serving player and after reconnecting.
 [ ] On the server, reconnect after serving. Check that the portions and
     single empty bucket are still present and the consumed items stay gone.
-[ ] Check the player's Zomboid/console.txt after joining. Look for one
-    [BucketCookIt] thank-you and the GitHub support link during the session.
+[ ] Join the server and open the default chat tab. Check for one light-blue
+    [BucketCookIt] thank-you with the GSVS-UK-ACM GitHub support link.
+    The same text should appear once in the player's Zomboid/console.txt.
 
 Report the first step that behaves differently and any matching error lines
 from the client or server log.

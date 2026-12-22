@@ -1,4 +1,4 @@
-BUCKET - COOK IT 0.1.2 | DEDICATED SERVER INSTALL
+BUCKET - COOK IT 0.1.6 | DEDICATED SERVER INSTALL
 
 1. Stop the server and back up its profile and world.
 2. Extract the BucketCookIt folder into the dedicated server account's
