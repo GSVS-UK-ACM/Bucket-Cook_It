@@ -1,0 +1,30 @@
+BUCKET - COOK IT 0.1.6
+Project Zomboid Build 42.21
+
+The same ZIP is used for single-player, multiplayer clients, and dedicated
+servers. No other mod is required. Project Cook is optional.
+
+CLIENT OR SOLO
+
+1. Close Project Zomboid.
+2. Extract the BucketCookIt folder to your Zomboid/mods folder. On Windows
+   this is usually %USERPROFILE%\Zomboid\mods. If you use a custom cache,
+   use the mods folder in that cache.
+3. Check that the final path ends in mods/BucketCookIt/42/mod.info.
+4. Start the game. Enable Bucket - Cook It for the solo save you want to
+   play, or join a server that has the same version of the mod enabled.
+
+DEDICATED SERVER
+
+1. Stop the server and back up the world and server profile.
+2. Copy BucketCookIt to the server's Zomboid/mods folder (or the mods folder
+   under -cachedir). Check the path ends in mods/BucketCookIt/42/mod.info.
+3. Add BucketCookIt to the server profile's Mods= list. Separate entries
+   with semicolons. This manual archive needs no WorkshopItems= entry.
+4. Restart the server. Everyone joining needs the same mod version.
+
+For an upgrade, close the game or stop the server and replace the earlier
+BucketCookIt folder. To roll back, restore the previous folder and profile.
+Restore the world backup if you need the world state from before the change.
+
+Source and issues: https://github.com/GSVS-UK-ACM/Bucket-Cook_It
